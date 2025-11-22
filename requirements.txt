@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langchain-chroma
+streamlit
+python-dotenv
+pypdf
+tiktoken
